@@ -1,0 +1,90 @@
+.styleDiv {
+    border: 4px solid #4dd8ff;
+    border-radius: 15px;
+    background-color: #23232f;
+}
+
+.styleDiv.main {
+    width: 500px;                       /* ширина */
+    height: 400px;                      /* высота */
+    padding: 25px;                      /* внутренний отпуск */
+    /*margin: 25px;                       !* внешний отступ *!*/
+
+    font-family: Arial, serif;
+    font-weight: bold;
+    font-size: 80pt;
+
+    /*==================================position_with_Flexbox==================================*/
+    display: flex;
+    flex-direction: column;             /* элементы идут в столбик */
+
+    /*==================================position_with_Grid==================================*/
+    /*display: grid;*/
+    /*grid-template-rows: 3fr 2fr;        !* экран 3 части, кнопки 2 части *!*/
+
+
+    gap: 20px;                          /* расстояние между элементами (можно margin, но gap удобнее) */
+    box-sizing: border-box;             /* padding и border не увеличивают общий размер элемента */
+}
+
+.styleDiv.screen {
+    background-color: #4dd8ff;
+
+    /*==================================position_with_Flexbox==================================*/
+    flex: 3;                            /* занимает 3 части */
+    display: flex;
+    align-items: center;                /* выравнивание по горизонтали */
+    justify-content: center;            /* выравнивание по вертикали */
+
+    /*==================================position_with_Grid==================================*/
+    /*display: grid;*/
+    /*place-items: center;                !* центрирование содержимого *!*/
+
+}
+
+.styleDiv.screen.max {
+    color: #ff0000;
+}
+
+
+
+.styleDiv.btn {
+    /*==================================position_with_Flexbox==================================*/
+    flex: 2;                            /* занимает 2 части */
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+
+    /*==================================position_with_Grid==================================*/
+    /*display: grid;*/
+    /*grid-template-columns: 1fr 1fr; !* две колонки *!*/
+    /*gap: 30px;*/
+    /*align-items: center;*/
+    /*justify-items: center;*/
+}
+
+.Button {
+    background-color: #4dd8ff;
+    border: none;
+    border-radius: 10px;
+    width: 100%;
+    height: 50%;
+
+    font-family: Arial, serif;
+    font-weight: bold;
+    font-size: 30pt;
+
+    /*==================================position_with_Flexbox==================================*/
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    /*==================================position_with_Grid==================================*/
+    /*width: 80%;*/
+}
+
+.Button.disable {
+    background-color: #59595b;
+    color: #3d3b3b;
+
+}
